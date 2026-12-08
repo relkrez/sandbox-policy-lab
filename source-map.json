@@ -258,10 +258,61 @@
             "heading": "Hostname blocking limitations",
             "added_by": "refresh workflow, pending SME review"
           }
+        },
+        {
+          "id": "L1-S4-Redadf21-1",
+          "text": "A deny rule blocks connections to a host, but it doesn't always stop the sandbox from resolving the host's name.",
+          "source": {
+            "kind": "docs",
+            "path": "see upstream commit edadf2178383aebb8ca79f5b8ef29bfb757759a9",
+            "heading": "DNS resolution and deny rules",
+            "added_by": "refresh workflow, pending SME review"
+          }
+        },
+        {
+          "id": "L1-S4-Redadf21-2",
+          "text": "If an allow rule matches a denied host's name, the sandbox can resolve that name.",
+          "source": {
+            "kind": "docs",
+            "path": "see upstream commit edadf2178383aebb8ca79f5b8ef29bfb757759a9",
+            "heading": "DNS resolution and deny rules",
+            "added_by": "refresh workflow, pending SME review"
+          }
+        },
+        {
+          "id": "L1-S4-Redadf21-3",
+          "text": "Broad allow rules, such as wildcards, are the most likely cause of a denied host's name being resolved.",
+          "source": {
+            "kind": "docs",
+            "path": "see upstream commit edadf2178383aebb8ca79f5b8ef29bfb757759a9",
+            "heading": "DNS resolution and deny rules",
+            "added_by": "refresh workflow, pending SME review"
+          }
+        },
+        {
+          "id": "L1-S4-Redadf21-4",
+          "text": "Connections to the denied host stay blocked even when its name resolves.",
+          "source": {
+            "kind": "docs",
+            "path": "see upstream commit edadf2178383aebb8ca79f5b8ef29bfb757759a9",
+            "heading": "DNS resolution and deny rules",
+            "added_by": "refresh workflow, pending SME review"
+          }
+        },
+        {
+          "id": "L1-S4-Redadf21-5",
+          "text": "To prevent the sandbox from making DNS requests for a host name, make sure no allow rule matches it.",
+          "source": {
+            "kind": "docs",
+            "path": "see upstream commit edadf2178383aebb8ca79f5b8ef29bfb757759a9",
+            "heading": "DNS resolution and deny rules",
+            "added_by": "refresh workflow, pending SME review"
+          }
         }
       ],
       "revised_for": [
-        "f3b9c47090031af3c486c8c871dab1045106fc60"
+        "f3b9c47090031af3c486c8c871dab1045106fc60",
+        "edadf2178383aebb8ca79f5b8ef29bfb757759a9"
       ]
     },
     {
